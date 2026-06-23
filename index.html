@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProcrastiPlant™ - Grow Responsibility</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <meta name="description"
+        content="ProcrastiPlant™ - A smart plant that grows when you complete tasks. Motivation that takes root.">
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader-content">
+            <img src="assets/seed.png" alt="Loading Seed" id="loading-seed">
+            <p>Planting idea...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="logo">ProcrastiPlant™</div>
+        <ul class="nav-links">
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#demo">Live Demo</a></li>
+            <li><a href="#story">Our Story</a></li>
+            <li><button id="dark-mode-toggle" aria-label="Toggle Dark Mode">🌙</button></li>
+            <li><a href="login.html" class="btn-primary-small">Get Started</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-content">
+            <h1 class="fade-in-up">Raise your hand if you’ve ever said, <br><span class="highlight">"Kal se pakka
+                    karunga."</span></h1>
+            <p class="subtitle fade-in-up delay-1">What if your laziness had consequences?</p>
+            <a href="login.html" class="btn-primary fade-in-up delay-2">Grow Up 🌱</a>
+        </div>
+        <div class="hero-image fade-in-up delay-3">
+            <div class="plant-container">
+                <img src="assets/plant_full.png" alt="ProcrastiPlant" class="floating-plant">
+                <div class="glow-effect"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works">
+        <h2 class="section-title">How It Works</h2>
+        <div class="steps-container">
+            <div class="step-card glass-card scroll-trigger">
+                <div class="step-icon">🎯</div>
+                <h3>1. Set Your Goals</h3>
+                <p>Input your daily tasks into the app.</p>
+            </div>
+            <div class="step-card glass-card scroll-trigger delay-1">
+                <div class="step-icon">🥀</div>
+                <h3>2. Miss a Task?</h3>
+                <p>Your plant wilts. No water, no growth.</p>
+            </div>
+            <div class="step-card glass-card scroll-trigger delay-2">
+                <div class="step-icon">🌿</div>
+                <h3>3. Complete a Task?</h3>
+                <p>Watch it bloom and thrive instantly.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Demo Section -->
+    <section id="demo">
+        <h2 class="section-title">Try The Simulation</h2>
+        <div class="demo-container glass-card">
+            <div class="demo-plant-area">
+                <img id="demo-plant" src="assets/sprout.png" alt="Demo Plant">
+                <div class="plant-status">Status: <span id="plant-health">Healthy</span></div>
+            </div>
+            <div class="demo-controls">
+                <div class="task-card">
+                    <p>Task: Finish the quarterly report</p>
+                    <div class="buttons">
+                        <button id="btn-complete" class="btn-success">Complete Task ✅</button>
+                        <button id="btn-skip" class="btn-danger" style="margin-left: 10px;">Skip Task ❌</button>
+                    </div>
+                </div>
+                <p class="demo-instruction">See how your choices affect the plant in real-time.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emotional Story Section -->
+    <section id="story">
+        <div class="story-content scroll-trigger">
+            <div class="story-text">
+                <h2>This is Tulsi Kumar.</h2>
+                <p>He used to procrastinate every day.</p>
+                <p class="dramatic-text">"When he dropped his first leaf... I cried."</p>
+            </div>
+            <div class="story-image">
+                <img src="assets/wilted.png" alt="Sad Plant" class="grayscale-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="stats">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <span class="counter" data-target="87">0</span>%
+                <p>Task Completion Rate</p>
+            </div>
+            <div class="stat-item">
+                <span class="counter" data-target="3">0</span>x
+                <p>Productivity Boost</p>
+            </div>
+            <div class="stat-item">
+                <span class="counter" data-target="42">0</span>%
+                <p>Procrastination Reduction</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta">
+        <div class="cta-content glass-card">
+            <h2>Motivation fades. <br>Responsibility grows roots.</h2>
+            <a href="adopt.html" class="btn-primary-large" style="text-decoration:none; display:inline-block;">Adopt
+                Your Plant</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 ProcrastiPlant™. All rights reserved.</p>
+        <div class="sound-toggle">
+            <span id="sound-icon">🔇</span> Sound Impact
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

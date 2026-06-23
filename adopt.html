@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adopt Your Plant - ProcrastiPlant™</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="logo"><a href="index.html">ProcrastiPlant™</a></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><button id="dark-mode-toggle">🌙</button></li>
+        </ul>
+    </nav>
+
+    <div class="dashboard-container">
+
+        <!-- Plant Profile Card -->
+        <div class="glass-card plant-profile">
+            <h2 id="plant-name" contenteditable="true">My Plant</h2>
+            <span class="edit-hint">(Click to rename)</span>
+
+            <div class="plant-visual-area">
+                <img id="dashboard-plant-img" src="assets/seed.png" alt="Current Plant Stage">
+            </div>
+
+            <div class="plant-stats">
+                <div class="stat-row">
+                    <span>Stage:</span>
+                    <strong id="plant-stage">Seed</strong>
+                </div>
+                <div class="stat-row">
+                    <span>Level:</span>
+                    <strong id="plant-level">1</strong>
+                </div>
+            </div>
+
+            <div class="progress-section">
+                <label>Health</label>
+                <div class="progress-bar-container">
+                    <div id="health-bar" class="progress-bar health" style="width: 50%;"></div>
+                </div>
+
+                <label>XP (Growth)</label>
+                <div class="progress-bar-container">
+                    <div id="xp-bar" class="progress-bar xp" style="width: 0%;"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Task Management -->
+        <div class="glass-card task-manager">
+            <h2>Today's Tasks</h2>
+            <div class="input-group">
+                <input type="text" id="new-task-input" placeholder="What needs to be done?">
+                <button id="add-task-btn" class="btn-primary-small">Add</button>
+            </div>
+
+            <ul id="task-list">
+                <!-- Tasks will be injected here -->
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- Notification Toast Container -->
+    <div id="toast-container"></div>
+
+    <script src="script.js"></script>
+    <script>
+        // Inline script for dashboard specific logic or ensuring init
+        document.addEventListener('DOMContentLoaded', () => {
+            // Re-use logic from script.js but trigger dashboard specific init
+            if (typeof initDashboard === 'function') initDashboard();
+        });
+    </script>
+</body>
+
+</html>
